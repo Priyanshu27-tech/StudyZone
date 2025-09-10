@@ -70,7 +70,7 @@ _See `/docs` for the full architecture diagram!_
 - **Core Features:**
   - Secure JWT authentication & role-based access
   - Course & content management
-  - Payment integration (Stripe)
+  - Payment integration (Razorpay)
 - **Data Models:** Users, Courses, Sections, Lectures, Reviews
 - **Database:** MongoDB (via Mongoose ODM)
 
@@ -177,7 +177,7 @@ REACT_APP_BACKEND_URL=http://localhost:5000/api
 - **Node.js:** v16+
 - **MongoDB Atlas** (for cloud DB)
 - **Cloudinary** (for media uploads)
-- **Stripe** (for payments)
+- **Razorpay** (for payments)
 - **Gmail App Password** (for sending emails, 2FA enabled)
 
 ---
@@ -197,4 +197,5 @@ npm test
 ---
 
 ## 💡 Empowering digital learning for everyone – students & educators alike! 🚀
+
 
